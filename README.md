@@ -1,73 +1,57 @@
-# React + TypeScript + Vite
+SellSharp Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page for SellSharp built with React + TypeScript + Vite + Tailwind CSS.
+Showcases features, benefits, use cases, and a clear call-to-action.
 
-Currently, two official plugins are available:
+*Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React, TypeScript, Vite
 
-## React Compiler
+Tailwind CSS for responsive design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React Icons for feature illustrations
 
-## Expanding the ESLint configuration
+* PROJECT STRUCTURE
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+src/
+├── components/
+│   ├── common/       # reusable components (Button)
+│   ├── layout/       # Navbar, Footer
+│   └── sections/     # Hero, Features, Benefits, UseCases, CTA
+├── data/             # static data (features list)
+├── pages/            # Home page
+├── App.tsx
+├── main.tsx
+└── index.css
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+* Approach
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Component-based architecture: reusable sections (Hero, Features, Benefits, UseCases, CTA).
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Responsive design for mobile, tablet, and desktop.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Data-driven features with icons.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Clean TypeScript code for maintainability.
+
+* Assumptions
+
+Static landing page (no backend).
+
+Icons used for illustration only.
+
+Focused on highlighting SellSharp’s value to users.
+
+
+* Features
+
+Hero section with CTA
+
+Features & Benefits
+
+UseCases for different audiences
+
+Clear Call-to-Action
+
+Fully responsive
